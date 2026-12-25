@@ -1,6 +1,6 @@
 """Modes — speed / accuracy presets over the same frozen readers.
 
-Part of Open Medical Jev (MIT).
+Part of Open Medical Jev (MITNC-1.1).
 
 The project ships three modes. They differ only in **how much of the
 pipeline runs per item** — never in the models, prompts or router:

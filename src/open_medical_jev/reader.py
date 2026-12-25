@@ -1,6 +1,6 @@
 """Reader — query llama.cpp servers and turn them into per-option signals.
 
-Part of Open Medical Jev (MIT).
+Part of Open Medical Jev (MITNC-1.1).
 
 Two readout structures are supported, matching the measured protocol (see
 ``docs/protocol.md``):

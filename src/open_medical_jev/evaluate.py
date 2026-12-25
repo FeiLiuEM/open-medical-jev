@@ -1,6 +1,6 @@
 """Evaluate — batch pipeline: items -> two readers -> fusion -> router -> summary.
 
-Part of Open Medical Jev (MIT).
+Part of Open Medical Jev (MITNC-1.1).
 
 Input items are JSON objects (JSONL file) in the schema documented in
 ``docs/protocol.md``::

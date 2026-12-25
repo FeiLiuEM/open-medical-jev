@@ -3,7 +3,7 @@ Open Medical Jev
 
 Copyright 2026 Open Medical Jev contributors (https://github.com/FeiLiuEM)
 
-Licensed under the MIT License (see LICENSE).
+Licensed under the MIT + No Capture License (MITNC-1.1) (see LICENSE).
 
 This repository contains code, recipes and documentation for routing-based
 decision making over frozen open-weight models. It does not contain, and does

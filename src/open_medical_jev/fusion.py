@@ -1,6 +1,6 @@
 """Fusion — combine per-option probabilities from several readers/signals.
 
-Part of Open Medical Jev (MIT).
+Part of Open Medical Jev (MITNC-1.1).
 
 Two small, deterministic combiners are provided:
 

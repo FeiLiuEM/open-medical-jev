@@ -1,6 +1,6 @@
 """Command line interface.
 
-Part of Open Medical Jev (MIT).
+Part of Open Medical Jev (MITNC-1.1).
 
 Usage examples::
 

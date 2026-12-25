@@ -1,6 +1,6 @@
 """Calibration — split-conformal quantiles for the guaranteed candidate set.
 
-Part of Open Medical Jev (MIT).
+Part of Open Medical Jev (MITNC-1.1).
 
 The router's default ``CONFORMAL_Q`` constants were calibrated on an in-house
 Chinese medical licensing-exam set. **For a different task distribution,

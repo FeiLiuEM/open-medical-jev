@@ -1,7 +1,7 @@
 """Mode tests — cascade gating logic + staged pipeline against mock servers.
 
 Run:  python3 tests/test_modes.py
-Part of Open Medical Jev (MIT).
+Part of Open Medical Jev (MITNC-1.1).
 
 The mock llama-server returns canned distributions; both servers point at the
 same mock. Completion calls are counted to verify the cascade really does

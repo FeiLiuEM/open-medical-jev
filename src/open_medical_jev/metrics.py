@@ -1,6 +1,6 @@
 """Metrics — coverage / accuracy views used by the evaluation reports.
 
-Part of Open Medical Jev (MIT).
+Part of Open Medical Jev (MITNC-1.1).
 
 All functions here operate on plain Python lists (no numpy required):
 
